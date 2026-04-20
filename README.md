@@ -14,5 +14,11 @@ Designed and implemented a relational database system based on a real-world ente
 - Relational Database Design
 - ERD Modeling
 
+## Key Concepts Applied
+- Database normalization (up to 3NF)
+- Entity-Relationship (ER) modeling
+- Primary and foreign key constraints
+- Data integrity and relational consistency
+
 ## Author
 Cebisile Masombuka
